@@ -1,0 +1,9 @@
+com/microservice/parties/domain/port/PartiesService.class
+com/microservice/parties/infrastructure/controller/PartiesController.class
+com/microservice/parties/domain/model/PartiesResult.class
+com/microservice/parties/infrastructure/repository/PartiesRepository.class
+com/microservice/parties/domain/model/PoliticalPartiesResut.class
+com/microservice/parties/MicroservicePartiesApplication.class
+com/microservice/parties/domain/model/PoliticalPartiesResut$PoliticalPartiesResutBuilder.class
+com/microservice/parties/domain/model/PartiesResult$PartiesResultBuilder.class
+com/microservice/parties/application/service/PartiesServiceImpl.class

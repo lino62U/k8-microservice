@@ -1,0 +1,7 @@
+/home/lupo/Documents/cloud/java-microservices/microservice-parties/src/main/java/com/microservice/parties/MicroservicePartiesApplication.java
+/home/lupo/Documents/cloud/java-microservices/microservice-parties/src/main/java/com/microservice/parties/application/service/PartiesServiceImpl.java
+/home/lupo/Documents/cloud/java-microservices/microservice-parties/src/main/java/com/microservice/parties/domain/model/PoliticalPartiesResut.java
+/home/lupo/Documents/cloud/java-microservices/microservice-parties/src/main/java/com/microservice/parties/infrastructure/controller/PartiesController.java
+/home/lupo/Documents/cloud/java-microservices/microservice-parties/src/main/java/com/microservice/parties/domain/port/PartiesService.java
+/home/lupo/Documents/cloud/java-microservices/microservice-parties/src/main/java/com/microservice/parties/infrastructure/repository/PartiesRepository.java
+/home/lupo/Documents/cloud/java-microservices/microservice-parties/src/main/java/com/microservice/parties/domain/model/PartiesResult.java
